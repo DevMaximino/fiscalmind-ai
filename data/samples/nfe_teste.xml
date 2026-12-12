@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NFe xmlns="http://www.portalfiscal.inf.br/nfe">
+    <infNFe Id="NFe35261112345678000195550010000001231123456789"
+            versao="4.00">
+
+        <ide>
+            <cUF>35</cUF>
+            <natOp>Venda de mercadoria</natOp>
+            <mod>55</mod>
+            <serie>1</serie>
+            <nNF>123</nNF>
+            <dhEmi>2026-11-28T10:30:00-03:00</dhEmi>
+        </ide>
+
+        <emit>
+            <CNPJ>12345678000195</CNPJ>
+            <xNome>AILTON MAXIMINO LTDA</xNome>
+        </emit>
+
+        <dest>
+            <CNPJ>98765432000110</CNPJ>
+            <xNome>MAXIMINOS LTDA</xNome>
+        </dest>
+
+        <total>
+            <ICMSTot>
+                <vProd>1500.00</vProd>
+                <vNF>1650.00</vNF>
+            </ICMSTot>
+        </total>
+
+    </infNFe>
+</NFe>
