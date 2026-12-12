@@ -1,6 +1,6 @@
 # FiscalMind AI
 
-Aplicação Java para leitura e exibição dos principais dados de uma NF-e em XML.
+(Em desenvolvimento) Aplicação Java para leitura e exibição dos principais dados de uma NF-e em XML. Projeto com o objetivo de estudar e analisar o ecossistema Java dentro do contexto fiscal. Colaboração de Inteligencia Artificial com o Copilot no VSCode e o ChatGPT.
 
 ## Requisitos
 
